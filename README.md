@@ -30,7 +30,6 @@ Write an assembly language program in 8051 to generate a 5 ms delay using Timer 
 
 8. Repeat steps 4–7 continuously.
 
-
 ## PROGRAM:
 ```
 ORG 0000H
